@@ -14,5 +14,10 @@
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26(%EC%9B%94)-%ED%9A%8C%EA%B3%A0'>2020.10.26 회고</a></li>
   </ul>
 </details>
-
+<details>
+  <summary>일일 TIL</summary>
+  <ul> 
+     <li><a href=''>2020.10.26 TIL</a></li>
+  </ul>
+</details>
 
