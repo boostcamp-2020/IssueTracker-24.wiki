@@ -9,14 +9,23 @@
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26-%ED%9A%8C%EC%9D%98%EB%A1%9D'>2020.10.26 회의록</a></li>
     </ul>
 </details>
+
 <details>
   <summary>:angry:일일 회고</summary>
   <ul> 
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26(%EC%9B%94)-%ED%9A%8C%EA%B3%A0'>2020.10.26 회고</a></li>
   </ul>
 </details>
+
 <details>
   <summary>:sweat:일일 TIL</summary>
+  <ul> 
+     <li><a href=''>2020.10.26 TIL</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>:book: 학습공유</summary>
   <ul> 
      <li><a href=''>2020.10.26 TIL</a></li>
   </ul>
