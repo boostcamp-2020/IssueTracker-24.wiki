@@ -4,10 +4,6 @@
 <summary>데일리 회고</summary>
 </details>
 
- [Examples](Examples)	
-
- [Features](Features)	
-
 # Test Design	
  [Interfaces](Interfaces)
 
