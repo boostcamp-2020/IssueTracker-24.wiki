@@ -27,7 +27,6 @@
 <details>
   <summary>:book: 학습공유</summary>
   <ul> 
-     <li><a href=''>2020.10.26 TIL</a></li>
   </ul>
 </details>
 
