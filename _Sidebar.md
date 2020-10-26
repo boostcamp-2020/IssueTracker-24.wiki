@@ -2,7 +2,7 @@
 ### [Home](Home)	 
 <details>
 <summary>데일리 회고</summary>
-[test2](https://github.com/boostcamp-2020/IssueTracker-24/wiki/2123)
+[2020.10.26(월) 회고](2020.10.26(월) 회고)
 </details>
 
  [Examples](Examples)	
