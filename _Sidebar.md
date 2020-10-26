@@ -20,8 +20,6 @@
 
  [Sample rate](Sample-rate)
 
- [test](test)	
-
 # Other	
  [Analysis and diagnostics](Analysis-and-diagnostics)	
 
