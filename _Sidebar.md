@@ -2,7 +2,6 @@
 ### [Home](Home)	 
 <details>
 <summary>데일리 회고</summary>
-### [2020.10.26(월) 회고](2020.10.26(월) 회고)
 </details>
 
  [Examples](Examples)	
