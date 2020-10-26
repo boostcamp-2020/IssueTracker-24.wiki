@@ -20,7 +20,7 @@
 <details>
   <summary>:sweat:일일 TIL</summary>
   <ul> 
-     <li><a href=''>2020.10.26 TIL</a></li>
+     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26-%EA%B3%B5%EB%B6%80%ED%95%9C-%EA%B2%83%EB%93%A4'>2020.10.26 TIL</a></li>
   </ul>
 </details>
 
