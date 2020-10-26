@@ -27,6 +27,7 @@
 <details>
   <summary>:book: 학습공유</summary>
   <ul> 
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%A9%EB%B2%95%EB%A1%A0'>애자일 스크럼 방법론</li>
   </ul>
 </details>
 
