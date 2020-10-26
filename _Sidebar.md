@@ -20,7 +20,7 @@
 
  [Sample rate](Sample-rate)
 
- [우리팀 화이팅](우리팀 화이팅)	
+ [test](test)	
 
 # Other	
  [Analysis and diagnostics](Analysis-and-diagnostics)	
