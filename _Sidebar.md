@@ -1,6 +1,6 @@
 # Overview
 ### [Home](Home) 
-### [2020.10.26(월) 회고](https://github.com/boostcamp-2020/IssueTracker-24/wiki/ground-rule)
+### [ground rule](https://github.com/boostcamp-2020/IssueTracker-24/wiki/ground-rule)
 <details>
 <summary>데일리 회고</summary>
 </details>
