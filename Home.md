@@ -1,4 +1,4 @@
-Welcome to the IssueTracker-24 wiki!
+꿈과 희망이 가득한 24조입니다~~
 
 저희 팀원을 소개합니다.
 
