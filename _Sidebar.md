@@ -1,6 +1,5 @@
 # Overview
-### [Home](Home)
-[ground rule](ground rule)	 
+### [Home](Home) 
 <details>
 <summary>데일리 회고</summary>
 </details>
