@@ -1,6 +1,6 @@
 # Overview
 #### :house:[Home](Home) 
-#### 👍 [ground rule](https://github.com/boostcamp-2020/IssueTracker-24/wiki/Ground-Rules)
+#### 👍 [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-24/wiki/Ground-Rules)
 #### :sunny:[Github 사용규칙](https://github.com/boostcamp-2020/IssueTracker-24/wiki/Github-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)  
 
 <details>
