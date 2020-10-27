@@ -1,8 +1,8 @@
 # Overview
 #### :house:[Home](Home) 
-#### 👍 [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-24/wiki/Ground-Rules)
+#### 👍[Ground Rules](https://github.com/boostcamp-2020/IssueTracker-24/wiki/Ground-Rules)
 #### :sunny:[Github 사용규칙](https://github.com/boostcamp-2020/IssueTracker-24/wiki/Github-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)  
-
+#### 📝 [제품백로그](https://docs.google.com/spreadsheets/d/1wukp65G0J8GofRCyOa-qqhg4Cei2ReM6sOE9rPNDIJc/edit#gid=503039929)
 <details>
  <summary>:smile:일일 회의록</summary>
      <ul>
