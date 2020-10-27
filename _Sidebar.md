@@ -7,7 +7,8 @@
  <summary>:smile:일일 회의록</summary>
      <ul>
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26-%ED%9A%8C%EC%9D%98%EB%A1%9D'>2020.10.26 회의록</a></li>
-    </ul>
+        <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.27-%ED%9A%8C%EC%9D%98%EB%A1%9D'>2020.10.27 회의록</a></li>
+</ul>
 </details>
 
 <details>
