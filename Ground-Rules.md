@@ -33,7 +33,7 @@
  * keyword는 영어로, 내용은 한글로 작성하는 것을 원칙으로 한다.
  * 두 개 이상의 function을 포함하는 경우 반드시 commit 메시지 내용에 작성한다.
 ```bash
-[keyword]: 제목
+[keyword]: 제목 #[issue number]
 
 내용
 ```
