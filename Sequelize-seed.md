@@ -46,7 +46,7 @@ module.exports = {
 ```
 
 4. 시더 실행
-    - sequelize:db:seed --seed category.js -> category.js에 있는 up() 메서드를 실행하여 데이터를 넣는다.
-    - sequelize.db:seed:all -> seeders 밑에 있는 모든 seed 파일의 up() 메서드를 실생하여 데이터를 넣는다.
-    - sequelize:db:undo --seed category.js -> category.js에 있는 down() 메서드를 실행하여 데이터를 삭제한다.
-    - sequelize:db:undo:all -> seeders 밑에 있는 모든 seed 파일의 down() 메서드를 실생하여 데이터를 삭제한다.
+    - sequelize db:seed --seed category.js -> category.js에 있는 up() 메서드를 실행하여 데이터를 넣는다.
+    - sequelize db:seed:all -> seeders 밑에 있는 모든 seed 파일의 up() 메서드를 실생하여 데이터를 넣는다.
+    - sequelize db:undo --seed category.js -> category.js에 있는 down() 메서드를 실행하여 데이터를 삭제한다.
+    - sequelize db:undo:all -> seeders 밑에 있는 모든 seed 파일의 down() 메서드를 실생하여 데이터를 삭제한다.
