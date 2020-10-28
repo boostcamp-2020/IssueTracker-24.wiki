@@ -41,3 +41,8 @@
 ## ✔️ Coding Convention
   * 함수는 화살표 함수 방식으로 작성한다.
   * 파일명은 단어가 여러개일 경우 - 로 구분한다. ex) category-model.js
+  * DB 테이블 명은 snake case(issue_label)
+  * 변수명은 camel case (issueLabel)
+  * 가져온 DB 모델은 pascal case (IssueLabel)
+  * [Backend] module.exports = ... / require(...)
+  * [Frontend] default export = ... / import ... from ...
