@@ -17,7 +17,7 @@
   <ul> 
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26(%EC%9B%94)-%ED%9A%8C%EA%B3%A0'>2020.10.26 회고</a></li>
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.27-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>2020.10.27 회고</a></li>
-     <li><a href=''>2020.10.28 회고</a></li>
+     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.28-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>2020.10.28 회고</a></li>
   </ul>
 </details>
 
