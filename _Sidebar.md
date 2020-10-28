@@ -32,7 +32,7 @@
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/%EC%95%A0%EC%9E%90%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%B0%A9%EB%B2%95%EB%A1%A0'>애자일 스크럼 방법론</li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/git-flow'>git-flow</li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/webpack-%EC%84%A4%EC%A0%95-webpack-dev-server'>webpack 설정</a></li>
-    <lit><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/Sequelize-seed'>Sequelize seed</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/Sequelize-seed'>Sequelize seed</a></li>
   </ul>
 </details>
 
