@@ -38,6 +38,6 @@
 내용
 ```
 
-## :smile: Coding Convention
+## ✔️ : Coding Convention
   * 함수는 화살표 함수 방식으로 작성한다.
   * 파일명은 단어가 여러개일 경우 - 로 구분한다. ex) category-model.js
