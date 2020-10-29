@@ -56,10 +56,10 @@
 
 5. 작업 브랜치를 upstream/feature-login에 rebase한다.  
     `git add . 현재 작업중인 내용을 tracked 상태로 만든다. (git status 에서 변경사항이 없다면 안해도 됨)`  
-    `git stash 현재 작업중인 내용을 저장한다. -- (git status 에서 변경사항이 없다면 안해도 됨)`  
+    `git stash 현재 작업중인 내용을 저장한다. (git status 에서 변경사항이 없다면 안해도 됨)`  
     `git pull --rebase upstream feature-login`  
     `git push origin 브렌치명`  
-    `git stash pop 현재 작업중이던 내용을 pop 하여 다시 불러온다. -- (git status 에서 변경사항이 없다면 안해도 됨)`  
+    `git stash pop 현재 작업중이던 내용을 pop 하여 다시 불러온다. (git status 에서 변경사항이 없다면 안해도 됨)`  
 
 6. 작업 브랜치를 origin에 push 한다.  
     `git push origin login-api`  
