@@ -34,8 +34,46 @@
 - hotfix 브랜치에서의 변경 사항은 develop 브랜치에도 merge하여 문제가 되는 부분을 처리해 주어야 한다.
 
 ### git-flow로 작업한 예시
-aldfjsaklfjsdfjsdlfjsdlfjdsfj
+```
+로그인 기능을 만든다.
+내가 맡은 역할을 로그인 api를 만드는 것이다.
+```
+* 현재 upstream에 feature-login 브랜치가 존재한다면 1,2번은 생략해도 된다.
+1. 로컬에 feature-login 브랜치 생성  
+    `git checkout develop`  
+    `git branch feature-login`
 
+2. upstream에 feature-login 브랜치 생성  
+    `git push --set-upstream upstream feature-login`  
+
+3. 자신이 구현할 기능에 대한 브랜치 생성  
+    `git fetch upstream`  
+    `git checkout feature-login`  
+    `git checkout -b login-api`  
+
+4. 기능 구현  
+    `git commit`  
+    `git push origin login-api`  
+
+5. 작업 브랜치를 upstream/feature-login에 rebase한다.  
+    `git pull --rebase upstream feature-login`  
+
+6. 작업 브랜치를 origin에 push 한다.  
+    `git push origin login-api`  
+
+7. Github에서 login-api 브랜치를 feature-login에 merge하는 Pull Request를 생성한다.  
+
+8. 팀원들에게 코드리뷰, 승인을 받으면 merge
+
+<br>
+
+**5번 작업이 필요한 이유**
+```
+동료와 같이 같은 기능을 개발하면 하나의 feature 브랜치에 커밋을 하게 됩니다. 
+서로 같은 커밋에서 시작했다가 feature 브랜치에 하나씩 merge 되기도 하고 얽히고설켜서 merge 되기도 합니다. 
+그러면 커밋 그래프가 복잡해지고 이력 확인을 할 때도 어렵게 됩니다. 
+그래서 커밋을 순차적으로 만들기 위해서 작업한 커밋이 feature의 최신 상태에서 시작하도록 rebase를 수행합니다.
+```
 
 <br>
 
