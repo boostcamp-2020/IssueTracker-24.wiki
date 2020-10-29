@@ -47,7 +47,7 @@
    - 분기구문은 @if 절을 이용하여 작성한다.
    - @if 표현식 { ... }
 ```
-@if  $justify{
+    @if $justify{
         justify-content: $justify;
     }
     @if $align{
