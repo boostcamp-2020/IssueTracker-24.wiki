@@ -44,3 +44,11 @@
 
 </details>
 
+<details>
+  <summary>:fire: Trouble Shooting</summary>
+  <ul> 
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.29-package-lock.json-conflict'>2020.10.29-package-lock.json</li>
+    
+  </ul>
+
+</details>
