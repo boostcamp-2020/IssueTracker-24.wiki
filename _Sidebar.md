@@ -26,6 +26,13 @@
 </details>
 
 <details>
+  <summary>:cry:주간 회고</summary>
+  <ul> 
+     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.26(%EC%9B%94)-%ED%9A%8C%EA%B3%A0'>2020.10.26 회고</a></li>
+  </ul>
+</details>
+
+<details>
   <summary>:angel:데일리 스크럼</summary>
   <ul> 
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.27--%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>2020.10.27 데일리 스크럼</a></li>
