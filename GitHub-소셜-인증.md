@@ -28,7 +28,7 @@
 
 **로그인 이후**
 - 서버로 api 요청시 storage에 저장하고 있던 jwt를 req.header에 넣어서 요청
-- server에서는 passport-jwt 를 통해 설정한 jwt-strategy를 사용하여 token 유효성 검사 및 authenticate 진행
+- server에서는 passport-jwt 를 통해 설정한 jwt-strategy를 사용하여 token 유효성 검사
 
 
 
