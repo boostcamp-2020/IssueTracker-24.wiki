@@ -1,5 +1,3 @@
-# GitHub 소셜 로그인
-
 ### 설치하는 패키지
 ```npm i passport passport-github passport-jwt jsonwebtoken```
 
