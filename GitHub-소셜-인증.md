@@ -19,8 +19,8 @@
 2. 라우터에서 passport.authenticate('github') 호출
 3. github-strategy 수행
 4. done 콜백 호출(두 번째 인수로 주로 사용자 정보를 넣는다)
-    - 두 번째 인수를 사용X => 로그인 실패
-    - 첫 번째 인수를 사용O => 서버 에러
+    - 두 번째 인수를 사용 X( ex. done(null, false) ) => 로그인 실패
+    - 첫 번째 인수를 사용 O( ex. done(error) ) => 서버 에러
 5. (성공적으로 done 콜백 호출시) passport.authenticate 의 콜백 함수에서 나머지 로직이 실행된다
     - 이 부분에서 snsId와 provider를 payload로 하는 jwt 토큰을 생성하고 client로 전송.
 6. client에서는 jwt를 storage에 저장
