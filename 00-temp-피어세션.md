@@ -28,7 +28,9 @@
 ### 04. Styled-Components
  - 스타일을 적용하기 위한 태그와 컴포넌트 태그를 구분하기 위해 스타일을 적용하는 태그 이름은 기존 태그를 그대로 활용하기로 했다. <Header>와 같은 semantic tag는 의미를 알 수 있었지만, <Div>와 같은 태그는 의미가 명확하지 않았다.
  - 태그 안에 className을 넣어서 구분하는 방법으로 해결할 수 있겠다.
-    - <div className="list-component'>
+    ```HTML
+       <div className="list-component'>
+    ```
 
 ### 05. 페어 프로그래밍
  - 24조는 live share를 통해서 1명이 코딩을 하고 3명이 설명과, 얘기를 하는 방식으로 진행했는데 1명이 많이 고생했지만 서로에 대해서 알 수 있는 시간을 가질 수 있었다.
