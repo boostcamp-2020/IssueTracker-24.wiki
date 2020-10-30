@@ -47,3 +47,4 @@
   * 가져온 DB 모델은 pascal case로 작성한다. (IssueLabel)
   * [Backend] module.exports = ... / require(...)
   * [Frontend] default export = ... / import ... from ...
+  * 만약 주석이 필요한 경우  // TODO: 해야 할 일 혹은 한 일을 적어준다(2020.10.30)
