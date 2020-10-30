@@ -28,7 +28,7 @@
 <details>
   <summary>:cry:주간 회고</summary>
   <ul> 
-     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0(2020.10.30)'>1주차 주간 회고(2020.10.30)</a></li>
+     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/week1-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0(2020.10.30)'>1주차 주간 회고(2020.10.30)</a></li>
   </ul>
 </details>
 
