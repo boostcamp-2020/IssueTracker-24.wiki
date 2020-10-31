@@ -28,6 +28,29 @@
 - 서버로 api 요청시 storage에 저장하고 있던 jwt를 req.header에 넣어서 요청
 - server에서는 passport-jwt 를 통해 설정한 jwt-strategy를 사용하여 token 유효성 검사
 
+### 간단한 테스트
+- **http://localhost:3000/auth/github/login 에 접근시**
+
+![image](https://user-images.githubusercontent.com/38288479/97781731-b2180c00-1bd0-11eb-96d1-88e14ab278a5.png)
+
+- **성공적으로 로그인 후에 client에는 json 반환**
+
+![image](https://user-images.githubusercontent.com/38288479/97781736-be9c6480-1bd0-11eb-9f50-3710fce43db7.png)
+
+- **jwt.io에서 decode 하여 확인하면**
+
+![image](https://user-images.githubusercontent.com/38288479/97781781-f3102080-1bd0-11eb-9b06-ed08be503f39.png)
+
+- **Postman을 이용한 로그아웃 테스트**
+    * Authorization -> Bearer 토큰을 넣어준다
+
+![image](https://user-images.githubusercontent.com/38288479/97781799-1aff8400-1bd1-11eb-87da-c75c3e7c1486.png)
+
+![image](https://user-images.githubusercontent.com/38288479/97781807-205cce80-1bd1-11eb-84ae-a0a22c1a4b22.png)
+
+- **토큰 없이 logout 요청 시 => unauthorized**
+
+![image](https://user-images.githubusercontent.com/38288479/97781813-2ce12700-1bd1-11eb-89c9-a97df5a8ace5.png)
 
 
 
