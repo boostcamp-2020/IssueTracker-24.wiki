@@ -60,6 +60,7 @@
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/CRA-%EC%95%88%EC%93%B0%EB%8A%94-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-eslint,-prettier-%EC%84%A4%EC%A0%95'>CRA 안쓰는 리액트 프로젝트 eslint설정</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/scss-%EB%AC%B8%EB%B2%95(version-1.0)'>scss 문법</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/GitHub-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8'>GitHub 소셜 로그인</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/Axios'>Axios</a></li>
   </ul>
 
 </details>
