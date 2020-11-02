@@ -43,13 +43,6 @@ title | method | url
 삭제 | DELETE | /milestones/{id}
 생성 | POST | /milestones
 
-### 이슈_마일스톤
-title | method | url
------ | ------ | ---
-조회 | GET | /issues/{id}/milestones
-생성 | POST | /issues/{id}/milestones
-삭제 | DELETE | /issues/{id}/milestones/{id}
-
 ### 댓글
 title | method | url
 ----- | ------ | ---
