@@ -79,7 +79,7 @@
   <summary>:fire: Trouble Shooting</summary>
   <ul> 
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.29-packagelock.json-conflict'>2020.10.29-packagelock.json</li>
-    
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.02-axios-vs-a-href'>axios vs href</a></li>
   </ul>
 
 </details>
