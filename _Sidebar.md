@@ -55,6 +55,13 @@
   </ul>
 </details>
 
+<details>
+  <summary>:umbrella:데모</summary>
+  <ul> 
+     <li>1주차, 생략</li>
+     <li><a href=''>2주차, 2020.11.06</a></li>
+  </ul>
+</details>
 
 <details>
   <summary>:tea:피어세션</summary>
