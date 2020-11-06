@@ -59,7 +59,7 @@
   <summary>:umbrella:데모</summary>
   <ul> 
      <li>1주차, 생략</li>
-     <li><a href=''>2주차, 2020.11.06</a></li>
+     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-2020.11.06'>2주차 데모 2020.11.06</a></li>
   </ul>
 </details>
 
