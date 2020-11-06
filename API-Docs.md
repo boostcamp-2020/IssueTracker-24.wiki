@@ -33,6 +33,7 @@ title | method | url
 title | method | url
 ----- | ------ | ---
 모두조회 | GET | /users
+자신조회 | GET | /users/current
 
 ### 마일스톤
 title | method | url
