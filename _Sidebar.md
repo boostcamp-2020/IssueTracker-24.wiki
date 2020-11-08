@@ -101,6 +101,6 @@
 <details>
   <summary>:cake: 우리의 코드 돌아보기</summary>
   <ul>
-    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/%5BBE%5D-%EC%9A%B0%EB%A6%AC%EC%9D%98-%EC%BD%94%EB%93%9C-%EB%8F%8C%EC%95%84%EB%B3%B4%EA%B8%B0'>[BE] 코드 돌아보기</li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EB%8F%8C%EC%95%84%EB%B3%B4%EA%B8%B0'>[BE] 코드 돌아보기</li>
   </ul>
 </details>
