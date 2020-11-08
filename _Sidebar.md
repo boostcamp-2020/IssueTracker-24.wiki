@@ -84,6 +84,7 @@
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/scss-%EB%AC%B8%EB%B2%95(version-1.0)'>scss 문법</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/GitHub-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8'>GitHub 소셜 로그인</a></li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/Axios'>Axios</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-react%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A0%8C%EB%8D%94%EB%A7%81-%ED%85%8C%EC%8A%A4%ED%8A%B8(%EC%A7%80%EC%86%8D%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%88%98%EC%A0%95-%EC%98%88%EC%A0%95)'>리액트 TDD 간단히 해보기</a></li>
   </ul>
 
 </details>
