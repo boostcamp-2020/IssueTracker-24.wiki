@@ -93,6 +93,7 @@
   <ul> 
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.10.29-packagelock.json-conflict'>2020.10.29-packagelock.json</li>
     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.02-axios-vs-a-href'>axios vs href</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94-%ED%95%B4%EB%B3%B4%EA%B8%B0'>렌더링 성능 최적화 해보기</a></li>
   </ul>
 
 </details>
