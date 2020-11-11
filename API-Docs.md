@@ -43,6 +43,7 @@ title | method | url
 수정 | PUT | /milestones/{id}
 삭제 | DELETE | /milestones/{id}
 생성 | POST | /milestones
+이슈추가 | POST | /milestones/{id}/issues
 
 ### 댓글
 title | method | url
