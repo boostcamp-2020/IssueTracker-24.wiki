@@ -49,8 +49,8 @@ title | method | url
 ----- | ------ | ---
 조회 | GET | /issues/{id}/comments
 생성 | POST | /issues/{id}/comments
-삭제 | DELETE | /issues/{id}/comments
-수정 | PUT | /issues/{id}/comments
+삭제 | DELETE | /comments/{id}
+수정 | PUT | /comments/{id}
 
 
 ### 댓글_이미지
