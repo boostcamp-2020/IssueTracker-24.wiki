@@ -21,6 +21,7 @@
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.09-%ED%9A%8C%EC%9D%98%EB%A1%9D'>2020.11.09 회의록</a></li>
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.10-%ED%9A%8C%EC%9D%98%EB%A1%9D'>2020.11.10 회의록</a></li>
         <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.11.-%ED%9A%8C%EC%9D%98%EB%A1%9D'>2020.11.11 회의록</a></li>
+        <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.12-%ED%9A%8C%EC%9D%98%EB%A1%9D'>2020.11.12 회의록</a></li>
       <ul>
 </details>
 
