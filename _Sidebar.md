@@ -65,6 +65,7 @@
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.06-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>2020.11.06 데일리 스크럼</a></li>
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.10-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>2020.11.10 데일리 스크럼</a></li>
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.11-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>2020.11.11 데일리 스크럼</a></li>
+    <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2020.11.12-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>2020.11.12 데일리 스크럼</a></li>
   </ul>
 </details>
 
