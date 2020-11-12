@@ -6,12 +6,12 @@ title | method | url
 생성 | POST | /issues
 일부수정 | PATCH | /issues/{id}
 
-### 이슈_유저
+### 이슈_유저 (담당자)
 title | method | url
 ----- | ------ | ---
 조회 | GET | /issues/{id}/users
-생성 | PUT | /issues/{id}/users/{id}
-삭제 | DELETE | /issues/{id}/users/{id}
+생성 | PUT | /issues/{issueId}/users/{userId}
+삭제 | DELETE | /issues/{issueId}/users/{userId}
 
 ### 라벨
 title | method | url
@@ -26,8 +26,8 @@ title | method | url
 title | method | url
 ----- | ------ | ---
 조회 | GET | /issues/{id}/labels
-생성 | PUT | /issues/{id}/labels/{id}
-삭제 | DELETE | /issues/{id}/labels/{id}
+생성 | PUT | /issues/{issueId}/labels/{labelId}
+삭제 | DELETE | /issues/{issueId}/labels/{labelId}
 
 ### 유저
 title | method | url
@@ -53,9 +53,10 @@ title | method | url
 삭제 | DELETE | /comments/{id}
 수정 | PUT | /comments/{id}
 
-
 ### 댓글_이미지
+- 미구현
 
 ### 이슈_이미지
+- 미구현
 
 참고 : https://www.mscharhag.com/api-design/rest-many-to-many-relations
