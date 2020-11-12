@@ -57,3 +57,5 @@ title | method | url
 ### 댓글_이미지
 
 ### 이슈_이미지
+
+참고 : https://www.mscharhag.com/api-design/rest-many-to-many-relations
