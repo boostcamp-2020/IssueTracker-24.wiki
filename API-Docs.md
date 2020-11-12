@@ -10,7 +10,7 @@ title | method | url
 title | method | url
 ----- | ------ | ---
 조회 | GET | /issues/{id}/users
-생성 | POST | /issues/{id}/users
+생성 | PUT | /issues/{id}/users/{id}
 삭제 | DELETE | /issues/{id}/users/{id}
 
 ### 라벨
@@ -26,7 +26,7 @@ title | method | url
 title | method | url
 ----- | ------ | ---
 조회 | GET | /issues/{id}/labels
-생성 | POST | /issues/{id}/labels
+생성 | PUT | /issues/{id}/labels/{id}
 삭제 | DELETE | /issues/{id}/labels/{id}
 
 ### 유저
