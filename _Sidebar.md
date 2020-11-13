@@ -49,6 +49,7 @@
   <ul> 
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/week1-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0(2020.10.30)'>1주차 주간 회고(2020.10.30)</a></li>
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/week2-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0(2020.11.06)'>2주차 주간 회고(2020.11.06)</a></li>
+     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/week3-%EB%A7%88%EC%A7%80%EB%A7%89-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0(2020.11.13)'>3주차 마지막 주간 회고(2020.11.13)</a></li>
   </ul>
 </details>
 
