@@ -76,7 +76,7 @@
   <ul> 
      <li>1주차 데모 생략</li>
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-2020.11.06'>2주차 데모 2020.11.06</a></li>
-     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-2020.11.13'>3주차 데모 2020.11.13</a></li>
+     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A7%88%EC%A7%80%EB%A7%89-%EB%8D%B0%EB%AA%A8-2020.11.13'>3주차 마지막 데모 2020.11.13</a></li>
   </ul>
 </details>
 
