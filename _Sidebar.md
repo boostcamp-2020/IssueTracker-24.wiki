@@ -86,6 +86,7 @@
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.10.30)'>1주차 피어세션 (2020.10.30)</a></li>
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.11.06)'>2주차 피어세션 (2020.11.06)</a></li>
      <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A7%88%EC%A7%80%EB%A7%89-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.11.13)-%EA%B0%95%EB%AF%BC%EC%88%98,-%EB%B0%95%EA%B8%B0%ED%98%B8'>3주차 마지막 피어세션 (2020.11.13) 민수, 기호</a></li>
+     <li><a href='https://github.com/boostcamp-2020/IssueTracker-24/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A7%88%EC%A7%80%EB%A7%89-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-(2020.11.13)-%EC%A0%95%EC%A7%80%EC%B0%AC,-%EC%86%A1%EC%A7%84%ED%98%84'>3주차 마지막 피어세션 (2020.11.13) 지찬, 진현</a></li>
   </ul>
 </details>
 
